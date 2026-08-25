@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+scipy
+shap
+rapidfuzz
+rank_bm25
+joblib
+python-multipart
+requests

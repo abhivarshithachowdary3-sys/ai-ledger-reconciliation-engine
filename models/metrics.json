@@ -1,0 +1,28 @@
+{
+  "pair_model": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "auto_resolve": {
+    "precision": 0.9333333333333333,
+    "recall": 1.0,
+    "f1": 0.9655172413793104
+  },
+  "subtype_macro_f1": 0.9514285714285714,
+  "anomaly_radar": {
+    "novel_cases": 12,
+    "caught": 12
+  },
+  "feature_cols": [
+    "pct_delta",
+    "abs_delta",
+    "n_gateway_rows",
+    "n_bank_rows",
+    "max_date_delta_lg",
+    "max_date_delta_gb",
+    "has_orphan_credit",
+    "missing_gateway",
+    "missing_bank"
+  ]
+}
